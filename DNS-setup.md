@@ -27,4 +27,20 @@ DNS запись на яндексе:
 Чтобы зайти на мой tiny сервачок
 
 > ssh ppolushkin@188.134.78.69
+> sudo mc
 
+затем открыть файл
+
+> /etc/apache2/apache2.conf
+
+где написано:
+
+> <VirtualHost *:80>
+>   ServerName venki-spb.ru
+>   Redirect permanent / http://www.venki-spb.ru
+> </VirtualHost>
+> 
+> <VirtualHost *:80>
+>   ServerName XN----7SBHMLHKDSELO1AO7JOA.XN--P1AI
+>   Redirect permanent / http://www.XN----7SBHMLHKDSELO1AO7JOA.XN--P1AI
+> </VirtualHost>
