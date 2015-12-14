@@ -35,12 +35,12 @@ DNS запись на яндексе:
 
 где написано:
 
-> <VirtualHost *:80>
->   ServerName venki-spb.ru
->   Redirect permanent / http://www.venki-spb.ru
-> </VirtualHost>
-> 
-> <VirtualHost *:80>
->   ServerName XN----7SBHMLHKDSELO1AO7JOA.XN--P1AI
->   Redirect permanent / http://www.XN----7SBHMLHKDSELO1AO7JOA.XN--P1AI
-> </VirtualHost>
+ <VirtualHost *:80>
+   ServerName venki-spb.ru
+   Redirect permanent / http://www.venki-spb.ru
+ </VirtualHost>
+ 
+ <VirtualHost *:80>
+   ServerName XN----7SBHMLHKDSELO1AO7JOA.XN--P1AI
+   Redirect permanent / http://www.XN----7SBHMLHKDSELO1AO7JOA.XN--P1AI
+ </VirtualHost>
